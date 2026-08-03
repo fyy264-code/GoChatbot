@@ -1,0 +1,7 @@
+GoChatbot测试知识：
+
+付伟洪设计的围棋智能机器人项目中，
+机器人名字叫GoChatbot。
+它采用Streamlit作为前端框架，
+使用FAISS构建本地知识库，
+通过DeepSeek模型完成智能问答。
